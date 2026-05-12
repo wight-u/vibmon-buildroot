@@ -1,0 +1,16 @@
+[Unit]
+Description=Generate SSH host keys on /data
+Before=sshd.service
+After=data.mount
+ConditionPathExists=!/data/ssh/ssh_host_rsa_key
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'mkdir -p /data/ssh && \
+  ssh-keygen -t rsa     -f /data/ssh/ssh_host_rsa_key     -N "" -q && \
+  ssh-keygen -t ecdsa   -f /data/ssh/ssh_host_ecdsa_key   -N "" -q && \
+  ssh-keygen -t ed25519 -f /data/ssh/ssh_host_ed25519_key -N "" -q'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

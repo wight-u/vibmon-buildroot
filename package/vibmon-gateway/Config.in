@@ -1,0 +1,14 @@
+config BR2_PACKAGE_VIBMON_GATEWAY
+	bool "vibmon-gateway"
+	depends on BR2_INSTALL_LIBSTDCPP
+	depends on BR2_TOOLCHAIN_HAS_THREADS
+	depends on BR2_USE_MMU
+	select BR2_PACKAGE_FFTW
+	select BR2_PACKAGE_SQLITE
+	select BR2_PACKAGE_OPENSSL
+	help
+	  C++20 IMU gateway: COBS frame decoder, lock-free ring buffer,
+	  FFTW3 vibration spectrum, SQLite persistence, HTTP REST and
+	  WebSocket dashboard on port 8080/8081.
+
+	  https://github.com/wight-u/vibmon-gateway

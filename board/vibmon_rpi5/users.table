@@ -1,0 +1,2 @@
+# username  uid  group  gid  password  home       shell       groups      comment
+vibmon      -1   vibmon  -1   =         /nonexistent  /bin/false  -           vibmon IMU gateway

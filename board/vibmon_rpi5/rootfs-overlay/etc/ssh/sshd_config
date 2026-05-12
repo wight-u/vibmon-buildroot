@@ -1,0 +1,8 @@
+PermitRootLogin prohibit-password
+PasswordAuthentication no
+PermitEmptyPasswords no
+UsePAM no
+HostKey /data/ssh/ssh_host_rsa_key
+HostKey /data/ssh/ssh_host_ecdsa_key
+HostKey /data/ssh/ssh_host_ed25519_key
+Subsystem sftp /usr/libexec/sftp-server

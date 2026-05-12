@@ -1,0 +1,10 @@
+config BR2_PACKAGE_VIBMON_KMOD
+	bool "vibmon-kmod"
+	depends on BR2_LINUX_KERNEL
+	help
+	  Out-of-tree Linux kernel module. Registers a line discipline
+	  (N_VIBMON) that attaches to /dev/ttyAMA0 and a char device
+	  /dev/vibmon0 that delivers complete, CRC-validated COBS frames
+	  to user space via read(2)/poll(2)/ioctl(2).
+
+	  https://github.com/wight-u/vibmon-kmod

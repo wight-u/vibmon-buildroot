@@ -1,0 +1,14 @@
+# Raspberry Pi 5 boot configuration — vibmon gateway image
+
+[all]
+arm_64bit=1
+
+# Free the primary PL011 UART (/dev/ttyAMA0) for the STM32 MCU link.
+# Bluetooth is disabled; the mini-UART is unused.
+dtoverlay=disable-bt
+enable_uart=1
+
+kernel=Image
+
+# Enough GPU memory for a headless system.
+gpu_mem=16

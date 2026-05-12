@@ -1,0 +1,12 @@
+# PREEMPT_RT patches fetched by linux-patches/fetch-rt-patch.sh — large,
+# kernel-version-specific, not committed (fetch on demand before building)
+linux-patches/*.patch
+linux-patches/*.patch.xz
+
+# Developer SSH keys — never committed; populate before building (see README)
+board/vibmon_rpi5/rootfs-overlay-local/
+
+# Editor
+.idea/
+*.swp
+*~

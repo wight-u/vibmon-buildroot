@@ -1,0 +1,6 @@
+menu "vibmon packages"
+
+source "$BR2_EXTERNAL_VIBMON_PATH/package/vibmon-gateway/Config.in"
+source "$BR2_EXTERNAL_VIBMON_PATH/package/vibmon-kmod/Config.in"
+
+endmenu
